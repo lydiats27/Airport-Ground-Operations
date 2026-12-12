@@ -286,4 +286,10 @@ Airport-Ground-Operations/
 
 ---
 
-\<p align="center">   \<b>✈️ Airport Ground Operations Analytics\</b>   \<br/>   \<i>Collect. Stream. Store. Process. Analyze. Visualize.\</i>   \<br/>\<br/>   \<a href="#-airport-ground-operations-analytics">⬆️ Back to Top\</a> \</p>
+---
+
+## ✈️ Airport Ground Operations Analytics
+
+**Collect. Stream. Store. Process. Analyze. Visualize.**
+
+[⬆️ Back to Top](#-airport-ground-operations-analytics)
