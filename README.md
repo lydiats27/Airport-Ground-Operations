@@ -260,7 +260,6 @@ Airport-Ground-Operations/
 6. Execute the PySpark analytics script.
 7. Import the generated CSV datasets into Power BI.
 
-> **Note:** AWS credentials and environment-specific configurations must be supplied separately. Never upload AWS access keys, secret keys, or other credentials to GitHub.
 
 ---
 
