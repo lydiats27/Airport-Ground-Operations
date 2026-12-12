@@ -136,33 +136,34 @@ Previously downloaded files are skipped to avoid unnecessary transfers.
 
 PySpark processes the collected JSON events and generates three analytical datasets.
 
-\<details>
-\<summary>\<b>📊 Operation-Level Analysis\</b>\</summary>
 
-- Total events by operation type
-- Average operation duration
-- Average delay
+<details>
+  <summary><b>📊 Operation-Level Analysis</b></summary>
 
-\</details>
+  - Total events by operation type
+  - Average operation duration
+  - Average delay
 
-\<details>
-\<summary>\<b>🛫 Stand-Level Analysis\</b>\</summary>
+</details>
 
-- Total operations by stand
-- Staff allocation
-- Baggage cart allocation
+<details>
+  <summary><b>🛬 Stand-Level Analysis</b></summary>
 
-\</details>
+  - Total operations by stand
+  - Staff allocation
+  - Baggage cart allocation
 
-\<details>
-\<summary>\<b>✈️ Flight-Level Analysis\</b>\</summary>
+</details>
 
-- Total events by flight
-- Average flight delay
-- Maximum recorded delay
-- Average operation duration
+<details>
+  <summary><b>✈️ Flight-Level Analysis</b></summary>
 
-\</details>
+  - Total events by flight
+  - Average flight delay
+  - Maximum recorded delay
+  - Average operation duration
+
+</details>
 
 ### 06. Data Visualization 📈
 
