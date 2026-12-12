@@ -2,26 +2,26 @@
 
 ### An End-to-End Data Engineering & Analytics Project
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/lydiats27/Airport-Ground-Operations](https://github.com/lydiats27/Airport-Ground-Operations)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge\&logo=github)" alt="View Repository"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/lydiats27/Airport-Ground-Operations/tree/main/artifacts](https://github.com/lydiats27/Airport-Ground-Operations/tree/main/artifacts)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore-Analytical_Data-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Explore-Analytical_Data-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Explore Data"/>
-&#x20; \</a>
-&#x20; \<a href="#-power-bi-dashboard">
-&#x20;   \<img src="[https://img.shields.io/badge/View-Power_BI_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/View-Power_BI_Dashboard-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="View Dashboard"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/lydiats27/Airport-Ground-Operations">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository"/>
+  </a>
+  <a href="https://github.com/lydiats27/Airport-Ground-Operations/tree/main/artifacts">
+    <img src="https://img.shields.io/badge/Explore-Analytical_Data-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Explore Data"/>
+  </a>
+  <a href="#-power-bi-dashboard">
+    <img src="https://img.shields.io/badge/View-Power_BI_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="View Dashboard"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square\&logo=apachekafka\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square\&logo=amazons3\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square\&logo=apachespark\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+</p>
 
 ---
 
@@ -286,4 +286,14 @@ Airport-Ground-Operations/
 
 ---
 
-\<p align="center">   \<b>✈️ Airport Ground Operations Analytics\</b>   \<br/>   \<i>Collect. Stream. Store. Process. Analyze. Visualize.\</i>   \<br/>\<br/>   \<a href="#-airport-ground-operations-analytics">⬆️ Back to Top\</a> \</p>
+
+<hr/>
+
+<p align="center">
+  <b>✈️ Airport Ground Operations Analytics</b>
+  <br/>
+  <i>Collect. Stream. Store. Process. Analyze. Visualize.</i>
+  <br/><br/>
+  <a href="#-airport-ground-operations-analytics">⬆️ Back to Top</a>
+</p>
+
