@@ -1,0 +1,34 @@
+import json
+import random
+import time
+import uuid
+from datetime import datetime, timezone
+
+flights = ["AI101", "SG404", "UK303", "6E202"]
+stands = ["A01", "A02", "B01", "B02"]
+
+operations = [
+    "aircraft_arrival",
+    "baggage_handling",
+    "ground_servicing",
+    "passenger_boarding",
+    "turnaround_complete"
+]
+
+while True:
+    event = {
+        "event_id": str(uuid.uuid4()),
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "flight_id": random.choice(flights),
+        "stand_id": random.choice(stands),
+        "operation": random.choice(operations),
+        "duration_minutes": random.randint(5, 45),
+        "staff_count": random.randint(2, 12),
+        "baggage_carts": random.randint(1, 5),
+        "delay_minutes": random.randint(0, 30),
+        "simulated": True
+    }
+
+    print(json.dumps(event), flush=True)
+
+    time.sleep(2)
