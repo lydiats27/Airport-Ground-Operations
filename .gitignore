@@ -1,0 +1,30 @@
+
+# Raw data
+data/raw/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archives
+*.zip
