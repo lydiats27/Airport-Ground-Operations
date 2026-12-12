@@ -17,7 +17,7 @@ The objective is to derive insights into:
 
 ## 📊 Power BI Dashboard Preview
 
-![Airport Ground Operations Dashboard](images/dashboard-overview.png)
+![Airport Ground Operations Dashboard](images/dashboard_overview.png)
 
 
 ## 🏗️ Architecture
