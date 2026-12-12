@@ -14,6 +14,12 @@ The objective is to derive insights into:
 - Staff and baggage cart allocation.
 - Operational performance across airport stands.
 
+
+## 📊 Power BI Dashboard Preview
+
+![Airport Ground Operations Dashboard](images/dashboard-overview.png)
+
+
 ## 🏗️ Architecture
 
 ```mermaid
