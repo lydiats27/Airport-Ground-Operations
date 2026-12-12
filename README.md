@@ -100,15 +100,17 @@ PySpark processes the collected JSON events and generates three analytical datas
 - Average operation duration
 
 ### 6. Data Visualization
-The aggregated CSV datasets were used to build a three-page Power BI dashboard.
 
-The dashboard covers:
-- Airport Operations Overview
-- Ground Operations & Resources
-- Operational Intelligence
+The aggregated CSV datasets were imported into Power BI to create an interactive, single-page dashboard titled **Airport Operations Overview**.
 
-It includes KPI cards, comparative charts, scatter plots, and interactive slicers.
-
+The dashboard includes:
+- KPI cards for total operations, average delay, staff allocation and turnaround duration.
+- Operations by type.
+- Baggage handling by stand.
+- Flight event distribution.
+- Average delay by flight.
+- Staff allocation by stand.
+- An interactive flight slicer.
 ## 📊 Analytical Outputs
 
 The project generates three CSV datasets:
@@ -186,7 +188,7 @@ The current repository contains the available Python implementation and analytic
 - Used Amazon S3 for cloud-based raw data storage.
 - Applied PySpark for distributed batch analytics.
 - Generated flight-level, stand-level, and operation-level analytical datasets.
-- Developed an interactive three-page Power BI dashboard.
+- Developed an interactive Power BI dashboard for airport operations analysis.
 
 ---
 
