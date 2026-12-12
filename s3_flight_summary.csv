@@ -1,0 +1,5 @@
+flight_id,total_events,average_delay,maximum_delay,average_duration
+SG404,460,15.13,30,25.74
+UK303,470,14.98,30,25.25
+AI101,435,14.87,30,25.06
+6E202,448,14.43,30,24.15

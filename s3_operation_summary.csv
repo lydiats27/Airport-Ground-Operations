@@ -1,0 +1,6 @@
+operation,total_events,average_duration,average_delay
+turnaround_complete,366,25.16,15.8
+ground_servicing,361,24.5,14.48
+passenger_boarding,389,25.62,13.96
+baggage_handling,365,24.03,14.47
+aircraft_arrival,332,26.02,15.7
